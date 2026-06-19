@@ -1,0 +1,372 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*PAGINA*/
+body{
+    background: linear-gradient(
+        180deg,
+        #1e1e1e 0%,
+        #1a1a1a 50%,
+        #f4c430 500%
+    );
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-y: scroll;
+}
+
+/*MENU*/
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 20px;
+
+    background-color: #252525;
+
+    border-bottom: 2px solid #f4c430;
+
+    display: flex;
+    justify-content: center;
+
+    z-index: 1000;
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #f4c430;
+}
+
+/*TELA INICIAL*/
+#home{
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/*NOME*/
+#home h1{
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+/*DESCRIÇÃO*/
+#home p{
+    color: #d0d0d0;
+    margin-bottom: 40px;
+}
+
+/*BOTÕES*/
+#botoesHome button{
+    width: 150px;
+    padding: 20px;
+
+    background: transparent;
+    border: 2px solid #f4c430;
+
+    color: white;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+#botoesHome button:hover{
+    background-color: #f4c430;
+    color: #1e1e1e;
+
+    transform: translateY(-5px);
+}
+
+/*SEÇÕES*/
+.secao{
+    padding: 100px 10%;
+}
+
+.secao{
+    display: none;
+}
+
+.ativa{
+    display: block;
+}
+
+/*TITULOS*/
+.titulo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo h2{
+    color: #d0d0d0;
+
+    font-size: 2.5rem;
+
+    position: relative;
+}
+
+.titulo h2::after{
+    content: "";
+
+    display: block;
+
+    width: 100px;
+    height: 3px;
+
+    background-color: #f4c430;
+
+    margin: 10px auto 0;
+}
+
+/*CONTEUDO*/
+.conteudo{
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    background-color: #2b2b2b;
+
+    border: 2px solid #f4c430;
+
+    border-radius: 15px;
+
+    padding: 30px;
+
+    box-shadow: 0 0 15px rgba(244,196,48,0.2);
+
+    margin-bottom: 25px;
+}
+
+
+/*FORMULARIO CONTATO*/
+#formContato{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#formContato label{
+    font-weight: bold;
+    color: #f4c430;
+}
+
+#formContato input,
+#formContato textarea{
+
+    padding: 12px;
+
+    border: 2px solid #444;
+
+    border-radius: 8px;
+
+    background-color: #1e1e1e;
+
+    color: white;
+
+    font-size: 1rem;
+
+    resize: none;
+}
+
+#formContato input:focus,
+#formContato textarea:focus{
+
+    outline: none;
+
+    border-color: #f4c430;
+}
+
+#formContato button{
+
+    background: transparent;
+
+    border: 2px solid #f4c430;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#formContato button:hover{
+
+    background-color: #f4c430;
+
+    color: #1e1e1e;
+}
+
+/*FORMULARIO INVALIDO*/
+.erro{
+    color: #ff4d4d;
+    font-size: 0.9rem;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/*TEMA CLARO*/
+#toggleTema{
+    width: 60px;
+    height: 30px;
+
+    background-color: #444;
+
+    border: 2px solid #f4c430;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    position: absolute;
+    right: 40px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 3px;
+
+    transition: 0.3s;
+}
+
+#bolaTema{
+    width: 20px;
+    height: 20px;
+
+    background-color: #f4c430;
+
+    border-radius: 50%;
+
+    transition: transform 0.3s ease;
+}
+
+.tema-claro #toggleTema{
+    background-color: #ddd;
+}
+
+.tema-claro #bolaTema{
+    background-color: #252525;
+    transform: translateX(28px);
+}
+
+.tema-claro{
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #e4e3e3 50%,
+        #f4c430 150%
+    );
+    color: #252525;
+}
+
+/* MENU */
+.tema-claro header{
+    background-color: white;
+    border-bottom: 2px solid #f4c430;
+}
+
+.tema-claro nav a{
+    color: #252525;
+}
+
+.tema-claro nav a:hover{
+    color: #f4c430;
+}
+
+/* HOME */
+.tema-claro #home p{
+    color: #555;
+}
+
+/* BOTÕES DA HOME */
+.tema-claro #botoesHome button{
+    color: #252525;
+    background-color: white;
+    border: 2px solid #f4c430;
+}
+
+.tema-claro #botoesHome button:hover{
+    background-color: #f4c430;
+    color: #252525;
+}
+
+/* TÍTULOS */
+.tema-claro .titulo h2{
+    color: #252525;
+}
+
+/* CARDS DE CONTEÚDO */
+.tema-claro .conteudo{
+    background-color: white;
+    color: #252525;
+
+    border: 2px solid #f4c430;
+
+    box-shadow: 0 0 15px rgba(244,196,48,0.15);
+}
+
+/* FORMULÁRIO */
+.tema-claro #formContato label{
+    color: #252525;
+}
+
+.tema-claro #formContato input,
+.tema-claro #formContato textarea{
+
+    background-color: #f8f8f8;
+
+    color: #252525;
+
+    border: 2px solid #cfcfcf;
+}
+
+.tema-claro #formContato input:focus,
+.tema-claro #formContato textarea:focus{
+
+    border-color: #f4c430;
+}
+
+/* BOTÃO ENVIAR */
+.tema-claro #formContato button{
+
+    background-color: white;
+
+    color: #252525;
+
+    border: 2px solid #f4c430;
+}
+
+.tema-claro #formContato button:hover{
+
+    background-color: #f4c430;
+
+    color: #252525;
+}

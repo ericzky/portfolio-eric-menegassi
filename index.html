@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--MENU-->
+<header id="menu">
+    <nav>
+
+    <a href="javascript:void(0)"
+       onclick="mostrarSecao('home'); irParaSecao('home');">
+       Início
+    </a>
+
+    <a href="javascript:void(0)"
+       onclick="mostrarSecao('sobre'); irParaSecao('sobre');">
+       Sobre Mim
+    </a>
+
+    <a href="javascript:void(0)"
+       onclick="mostrarSecao('contato'); irParaSecao('contato');">
+       Contato
+    </a>
+
+</nav>
+
+<div id="toggleTema" onclick="alternarTema()">
+    <div id="bolaTema"></div>
+</div>
+</header>
+
+    <!--TELA INICIAL-->
+    <section id="home">
+        <!--NOME-->
+        <div id="perfil">
+            <h1>Eric Ferreira Menegassi</h1>
+            <p>Desenvolvedor Frontend Júnior | HTML, CSS e JavaScript | Estudante de ADS</p>
+        </div>
+        <!--BOTOES-->
+        <div id="botoesHome">
+
+            <button onclick="mostrarSecao('sobre'); irParaSecao('sobre')">
+                Sobre
+            </button>
+
+            <button onclick="mostrarSecao('formacao'); irParaSecao('formacao')">
+                Formação
+            </button>
+
+            <button onclick="mostrarSecao('portifolio'); irParaSecao('portifolio')">
+                Portifólio
+            </button>
+
+            <button onclick="mostrarSecao('contato'); irParaSecao('contato')">
+                Contato
+            </button>
+
+        </div>
+    </section>
+
+    <!--SOBRE-->
+    <section id="sobre" class="secao">
+        <div class="titulo">
+            <h2>Sobre Mim</h2>
+        </div>
+
+        <div class="conteudo">
+            <p>Olá! Meu nome é Eric Ferreira Menegassi e sou estudante de Análise e Desenvolvimento de Sistemas na Uninter.<br>Tenho grande interesse pela área de tecnologia, especialmente desenvolvimento web. Busco constantemente aprender novas ferramentas e aprimorar minhas habilidades para construir uma carreira sólida na área de TI.<br>Além da tecnologia, gosto de música, especialmente rock clássico, tocar violão e viver novas experiências.<br>Sou uma pessoa dedicada, focada, com facilidade para aprender e sempre disposta a enfrentar novos desafios.</p>
+        </div>
+    </section>
+
+    <!--FORMAÇÃO-->
+    <section id="formacao" class="secao">
+        <div class="titulo">
+            <h2>Minha Formação</h2>
+        </div>
+
+        <div class="conteudo">
+            <p>Tecnólogo em Análise e Desenvolvimento de Sistemas - Uninter (em andamento)</p>
+        </div>
+
+        <div class="conteudo">
+            <p>Design Gráfico | Princípios e Aspectos Tipográficos - Estácio (Concluído)</p>
+        </div>
+
+        <div class="conteudo">
+            <p>Design Gráfico | Photoshop, Illustrator - Udemy (Concluído)</p>
+        </div>
+
+        <div class="conteudo">
+            <p>Google Sheets - Udemy (Concluído)</p>
+        </div>
+
+        <div class="conteudo">
+            <p>Português - Nativo<br>Inglês - Intermediário (Leitura técnica e compreensão de conteúdos relacionados à tecnologia)</p>
+        </div>
+    </section>
+
+    <!--PORTIFÓLIO-->
+    <section id="portifolio" class="secao">
+        <div class="titulo">
+            <h2>Meu Portifólio</h2>
+        </div>
+
+        <div class="conteudo">
+            <p>Portfólio Pessoal:<br>Desenvolvimento de um site de portfólio utilizando HTML5, CSS3 e JavaScript, com design responsivo e navegação por seções.<br>Tecnologias:
+            HTML5 • CSS3 • JavaScript</p>
+        </div>
+    </section>
+
+    <!--CONTATO-->
+    <section id="contato" class="secao">
+        <div class="titulo">
+            <h2>Entre em Contato</h2>
+        </div>
+
+        <div class="conteudo">
+            <p>Entre em contato comigo através do formulário abaixo
+        </div>
+
+        <div class="conteudo">
+            
+                <form id="formContato" novalidate>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome">
+                    <span id="erroNome" class="erro"></span>
+                    
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Digite seu email">
+                    <span id="erroEmail" class="erro"></span>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>
+                    <span id="erroMensagem" class="erro"></span>
+
+                    <button type="submit">
+                        Enviar
+                    </button>
+                </form>
+        </div>
+
+        <div class="conteudo">
+            <p>Estou sempre aberto para novas oportunidades de aprendizado, projetos acadêmicos e conexões profissionais na área de tecnologia.</p>
+        </div>
+     </section>
+<script src="script.js"></script>
+</body>
+</html>
